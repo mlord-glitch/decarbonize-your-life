@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  background: #fbfaf6;
+  color: #26312d;
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(208, 166, 79, 0.16), transparent 28rem),
+    linear-gradient(180deg, #fbfaf6 0%, #f3f7ef 50%, #fbfaf6 100%);
+}
+
+::selection {
+  background: #d0a64f;
+  color: #1f2925;
+}
+
+.climate-image {
+  background:
+    linear-gradient(140deg, rgba(47, 93, 80, 0.88), rgba(91, 127, 140, 0.66), rgba(208, 166, 79, 0.52)),
+    repeating-linear-gradient(115deg, rgba(255, 255, 255, 0.18) 0 2px, transparent 2px 28px),
+    linear-gradient(120deg, #61766f, #c4d2b8);
+}
+
+.field-pattern {
+  background-image:
+    linear-gradient(rgba(47, 93, 80, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(47, 93, 80, 0.08) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
